@@ -1,5 +1,3 @@
-# インストール手順(CentOS)
-
 ## OSのインストール
 今回の例では CentOS Cloud imageを使って、OpenStack上で構築します。
 
