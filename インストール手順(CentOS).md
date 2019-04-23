@@ -274,4 +274,4 @@ Total packets dropped:               0
 
 実際に使用するために続けてRESTgwのインストールに進み下さい。
 
-[[https://github.com/tj8000rpm/rtpgen-restgw/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86(CentOS)]]
+[Rtpgen-RESTgw インストール手順 (CentOS)](https://github.com/tj8000rpm/rtpgen-restgw/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86%28CentOS%29)
