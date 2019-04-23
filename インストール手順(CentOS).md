@@ -71,14 +71,11 @@ Hugepagesize:       2048 kB
 ## 必要パッケージのインストール
 
 ### DPDKのビルドに必要なパッケージのインストール
-**追記予定**
 ```bash
 sudo yum install -y kernel-devel gcc pciutils numactl-devel
-
 ```
 
 ### rtpgenのインストールに必要なパッケージのインストール
-**追記予定**
 ```bash
 sudo yum install -y  git protobuf-c-devel
 ```
