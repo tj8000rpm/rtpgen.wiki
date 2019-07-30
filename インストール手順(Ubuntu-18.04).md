@@ -159,8 +159,7 @@ git clone https://github.com/tj8000rpm/rtpgen.git
 cd rtpgen
 ```
 
-**ワークアラウンド**
-現状Makefileが対応しておらず、ワークアラウンドでMakefileの修正を下記の通り実施してください。
+> **ワークアラウンド** 現状Makefileが対応しておらず、ワークアラウンドでMakefileの修正を下記の通り実施してください。
 
 ```diff -up Makefile.orig Makefile
 --- Makefile.orig       2019-07-30 04:37:45.544000000 +0000
